@@ -1,2 +1,2 @@
 # pyfunctions
-This is a super mario arcade game for kids built in python
+This is our program which contains a list of functions...
